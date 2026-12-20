@@ -1,0 +1,8 @@
+{
+  "name": "TurboMap",
+  "short_name": "TurboMap",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4eedd",
+  "theme_color": "#dde5cc"
+}
